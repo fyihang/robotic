@@ -119,3 +119,7 @@ python3 data/update.py --render              # Regenerate exports from local dat
 python3 data/update.py --check               # Check export consistency without writing or fetching
 python3 -m unittest discover -s tests -v     # Run unit tests
 ```
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
