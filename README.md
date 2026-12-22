@@ -1,5 +1,7 @@
 # Robotic
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Block known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables, Cloudflare, Nginx, or Caddy.
 
 ## Why This Exists
